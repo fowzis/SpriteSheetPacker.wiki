@@ -1,4 +1,4 @@
-[[Copied from nickgravelyn/SpriteSheetPacker.wiki.git|https://github.com/nickgravelyn/SpriteSheetPacker/wiki/Using-Sprite-Sheet-Packer-with-XNA-GS]]
+[[Courtesy of nickgravelyn/SpriteSheetPacker wiki|https://github.com/nickgravelyn/SpriteSheetPacker/wiki/Using-Sprite-Sheet-Packer-with-XNA-GS]]
 
 Sprite Sheet Packer includes two ways for XNA games to consume the files:
 
